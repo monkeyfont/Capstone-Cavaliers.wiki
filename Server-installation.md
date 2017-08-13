@@ -2,7 +2,7 @@
 
 ### Requirements
 
--- Use python ### 2.7
+-- Use python _**2.7**_
 
 -- open cmd prompt/terminal
 
