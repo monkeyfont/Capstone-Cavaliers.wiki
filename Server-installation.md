@@ -1,8 +1,8 @@
-# Instructions to run the server scripts on a local installation
+# Instructions to install and run a local server.
 
-### Requirements
+### Prerequisites
 
--- Use python _**2.7**_
+-- Python _**2.7**_
 
 -- Ensure pip is for python 2.7
 
