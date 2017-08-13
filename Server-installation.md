@@ -4,7 +4,7 @@
 
 -- Python _**2.7**_
 
--- Ensure pip is for python 2.7
+-- Pip for python27
 
 To check this type 
 
