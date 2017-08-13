@@ -1,4 +1,6 @@
-## Instructions to run the server scripts on a local installation
+# Instructions to run the server scripts on a local installation
+
+### Requirements
 
 -- Use python ### 2.7
 
@@ -10,30 +12,27 @@ To check this type
 
 	> pip -V
 
-if it says python 2, ignore the block below
-
 If the default pip version is for python 3, we need to force commands to use python27:
-
-prefix all pip commands with:
 		
-> py -2.7 -m
+	> py -2.7 -m
 	
 so for 
 		
-> pip install flask
+	> pip install flask
 	
 it should look like 
 		
-> py -2.7 -m pip install flask
+	> py -2.7 -m pip install flask
 
+### Installing the libraries
 
-2. Install libraries:
 	> pip install flask
 	> pip install flask-socketio
 	> pip install eventlet
 
+### Pull from github
 
-3. pull latest server files from github
+   pull the latest server files from github
    navigate to /server_files
     
    open __init__.py in pycharm as a FLASK project and run it
