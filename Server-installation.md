@@ -4,8 +4,6 @@
 
 -- Use python _**2.7**_
 
--- open cmd prompt/terminal
-
 -- Ensure pip is for python 2.7
 
 To check this type 
