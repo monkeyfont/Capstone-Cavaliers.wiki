@@ -3,7 +3,9 @@
 1. Remove all cubes of a single color when you treat a city.
 2. Administer known cures for free upon moving.
 
-in code: implemented in generic 1. treatDisease() and 2 .move() functions.
+in code: implemented in generic 
+1. treatDisease() and 
+2. __medicCureAfterMove(self, playerObj, cityObj). This is placed inside every function that would move a player. 
 
 ## Researcher
 
