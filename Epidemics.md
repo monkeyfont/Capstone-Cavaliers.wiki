@@ -14,7 +14,7 @@ When an epidemic card is drawn, the game should be immediately stopped. The bott
 
 The infection discard pile is then shuffled and added back on top of the infection deck.
 
-**It is possible to draw 2 epidemic cards at once. In this case, the first one is handled, then the second.**
+**It is possible to draw 2 epidemic cards in the same draw stage. In this case, the first one is handled, then the second.**
 
 
 ## Backend logic
