@@ -15,3 +15,9 @@ When an epidemic card is drawn, the game should be immediately stopped. The bott
 The infection discard pile is then shuffled and added back on top of the infection deck.
 
 **It is possible to draw 2 epidemic cards at once. In this case, the first one is handled, then the second.**
+
+
+## Backend logic
+
+This is handled in the endOfRound() function. Players first draw their cards, and they are added to their hand. The code then calls processEpidemics(), which checks through each player's hand to see if there is an epidemic(s).
+It then carries out the epidemic logic, and returns a python dictionary {epidemic:"yes" cities:[]} where each city in cities is the city hit by the epidemic. 
