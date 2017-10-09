@@ -20,4 +20,5 @@ The infection discard pile is then shuffled and added back on top of the infecti
 ## Backend logic
 
 This is handled in the endOfRound() function. Players first draw their cards, and they are added to their hand. The code then calls processEpidemics(), which checks through each player's hand to see if there is an epidemic(s).
-It then carries out the epidemic logic, and returns a python dictionary {epidemic:"yes" cities:[]} where each city in cities is the city hit by the epidemic. 
+It then carries out the epidemic logic, where it calls infectCity() to infect.
+It then returns a dictionary {epidemic:bool epidemicCities:[], infections:[]} where each city in cities is the city hit by the epidemic. 
