@@ -6,7 +6,7 @@ Requires python2.7.13 ++ and pip 9.0.0 ++
 
 1. command line: type `pip install -r requirements.txt ` Unless using a virtualenv, this will install the required python libraries system wide.
 
-1. command line: type `python run.py` Ensure it is running python27. To force python27, you could also try `py -2.7 run.py`
+1. To run the server, in command line: type `python run.py` Ensure it is running python27. To force python27, you could also try `py -2.7 run.py`
 
 
 
