@@ -4,8 +4,7 @@ Requires python2.7.13 ++ and pip 9.0.0 ++
 
 1. navigate to /pandemic
 
-2.in command line type:
-`pip install -r requirements.txt `
+1. in command line type: `pip install -r requirements.txt `
 
 
 ***
