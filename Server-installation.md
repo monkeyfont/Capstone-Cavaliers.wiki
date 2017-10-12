@@ -9,7 +9,7 @@ pip install -r requirements.txt
 
 
 ***
-# OLD INSTRUCTIONS!!!!!!
+# OLD INSTRUCTIONS, ONLY USE IF THE ABOVE FAILS!
 ***
 
 
