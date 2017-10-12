@@ -2,10 +2,10 @@
 
 Requires python2.7.13 ++ and pip 9.0.0 ++ 
 
-navigate to /pandemic
+1. navigate to /pandemic
 
-in command line type:
-pip install -r requirements.txt 
+2.in command line type:
+`pip install -r requirements.txt `
 
 
 ***
