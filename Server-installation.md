@@ -2,9 +2,12 @@
 
 Requires python2.7.13 ++ and pip 9.0.0 ++ 
 
-1. navigate to /pandemic
+1. in the command line, navigate to the pandemic folder. (it contains run.py and setup.py) `cd .../pandemic`
 
-1. in command line type: `pip install -r requirements.txt `
+1. in command line type: `pip install -r requirements.txt ` Unless using a virtualenv, this will install the required python libraries system wide.
+
+1. in the command line, type `python run.py` Ensure it is running python27. To force python27, you could also try `py -2.7 run.py`
+
 
 
 ***
