@@ -1,4 +1,18 @@
-# Instructions to install and run a local server.
+# NEW INSTRUCTIONS
+
+Requires python2.7.13 ++ and pip 9.0.0 ++ 
+
+navigate to /pandemic
+
+in command line type:
+pip install -r requirements.txt 
+
+
+***
+# OLD INSTRUCTIONS!!!!!!
+***
+
+
 
 ### Prerequisites
 
@@ -42,3 +56,5 @@ it should look like
 or if you need to force python27  
 
 	> py -2.7 __init__.py
+
+***
