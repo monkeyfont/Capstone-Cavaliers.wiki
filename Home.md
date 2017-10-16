@@ -1,5 +1,5 @@
 Welcome to the Capstone-Cavaliers wiki!
 
-Our documentation is stored here.
+server on AWS:
 
-By the way, we should probably give this page some love!
+http://54.206.121.48:5000
