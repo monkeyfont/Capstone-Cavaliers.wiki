@@ -3,6 +3,9 @@ Welcome to the Capstone-Cavaliers wiki!
 # TravisCI:
 
 https://travis-ci.org/monkeyfont/Capstone-Cavaliers
+
+Last build status of master:
+
 ![](https://travis-ci.org/monkeyfont/Capstone-Cavaliers.svg?branch=master)
 
 ## server on AWS:
