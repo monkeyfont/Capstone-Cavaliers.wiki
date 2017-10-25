@@ -1,8 +1,9 @@
 Welcome to the Capstone-Cavaliers wiki!
 
-## TravisCI:
+# TravisCI:
 
 https://travis-ci.org/monkeyfont/Capstone-Cavaliers
+![](https://travis-ci.org/monkeyfont/Capstone-Cavaliers.svg?branch=master)
 
 ## server on AWS:
 Won't work at massey.
